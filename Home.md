@@ -1,5 +1,3 @@
-# Welcome to the advent-of-js-and-css-2023 wiki!
-
 ## Local set up
 
 ### Allow single line commits with `git lg`
