@@ -4,6 +4,8 @@
 
 ### Allow single line commits with `git lg`
 
+This helps in finding the most recent commit from `staging` when you're trying to rebase.
+
 Run the following command in your terminal:
 
 ```
