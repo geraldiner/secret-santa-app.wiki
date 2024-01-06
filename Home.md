@@ -2,7 +2,7 @@
 
 ## Local set up
 
-### Allow single line commits in `git log`
+### Allow single line commits with `git lg`
 
 Run the following command in your terminal:
 
